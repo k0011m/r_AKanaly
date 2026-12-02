@@ -1,5 +1,7 @@
 # r_AKanaly
 
+Codexの直接VM操作を防ぐHookと拒否記録については、[vmrun起動拒否Hook](md/technical/vmrun_hook_guard.md)を参照してください。
+
 **日本語** | [English](README.en.md)
 
 ## Guest OSはWindows Proを推奨します

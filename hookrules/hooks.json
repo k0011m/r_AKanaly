@@ -15,7 +15,7 @@
     ],
     "PreToolUse": [
       {
-        "matcher": "Bash|shell_command|functions\\.shell_command|mcp__.*",
+        "matcher": "Bash|shell|shell_command|exec_command|functions\\.(shell|shell_command|exec_command)|mcp__.*",
         "hooks": [
           {
             "type": "command",
@@ -29,7 +29,7 @@
     ],
     "PermissionRequest": [
       {
-        "matcher": "Bash|shell_command|functions\\.shell_command|mcp__.*",
+        "matcher": "Bash|shell|shell_command|exec_command|functions\\.(shell|shell_command|exec_command)|mcp__.*",
         "hooks": [
           {
             "type": "command",
